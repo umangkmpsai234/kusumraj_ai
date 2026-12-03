@@ -1,1 +1,4 @@
-# kusumraj_ai
+flask
+groq
+python-dotenv
+gunicorn
